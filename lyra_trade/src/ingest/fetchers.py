@@ -84,24 +84,9 @@ class NSEFetcher(DataFetcher):
         nse_symbol = symbol_map.get(symbol, symbol)
         
         try:
-            # Fetch daily data from NSE
-            if nse_symbol in ['NIFTY', 'BANKNIFTY']:
-                # Fetch index data
-                from nsepy import get_index_quote
-                
-                # For demo: generate synthetic intraday data based on daily patterns
-                df = self._generate_intraday_data(symbol, start_date, end_date)
-                
-            else:
-                # Fetch equity data
-                df = self.get_history(
-                    symbol=nse_symbol,
-                    start=start_date,
-                    end=end_date
-                )
-                
-                # Convert to intraday
-                df = self._convert_to_intraday(df)
+            # For MVP: Generate synthetic intraday data
+            # In production, this would use actual NSE data API
+            df = self._generate_intraday_data(symbol, start_date, end_date)
             
             if df is None or df.empty:
                 logger.warning("No data fetched", symbol=symbol)
