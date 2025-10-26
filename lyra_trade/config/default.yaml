@@ -1,0 +1,79 @@
+# LyraTrade Mentor Default Configuration
+
+data:
+  sources:
+    - nsepy
+    - yfinance
+  default_interval: 15m
+  cache_ttl_seconds: 3600
+  
+features:
+  indicators:
+    ema:
+      periods: [8, 21, 50, 200]
+    rsi:
+      period: 14
+    atr:
+      period: 14
+    macd:
+      fast: 12
+      slow: 26
+      signal: 9
+    bollinger:
+      period: 20
+      std_dev: 2
+    donchian:
+      period: 20
+  
+  derived:
+    vwap: true
+    volatility_regime: true
+    momentum_score: true
+
+backtest:
+  initial_capital: 100000
+  commission:
+    per_trade: 20
+    percentage: 0.0002
+  slippage:
+    percentage: 0.0005
+    min_value: 0.02
+  position_sizing:
+    method: atr_based
+    risk_per_trade: 0.01
+  
+risk:
+  max_position_size: 0.1  # 10% of capital per position
+  max_daily_loss: 0.025    # 2.5% daily stop
+  consecutive_loss_threshold: 3
+  
+strategy:
+  ranking:
+    weights:
+      sharpe: 0.30
+      expectancy: 0.25
+      win_rate: 0.20
+      stability: 0.15
+      max_dd: 0.10
+  
+  thresholds:
+    min_sharpe: 1.0
+    min_trades: 50
+    max_drawdown: 0.30
+
+ui:
+  chart:
+    default_height: 600
+    default_width: 1200
+    candle_style: "candle"
+  
+  mode:
+    beginner_features:
+      - simple_charts
+      - basic_strategies
+      - guided_explanations
+    advanced_features:
+      - custom_indicators
+      - parameter_optimization
+      - detailed_metrics
+      - monte_carlo_analysis
