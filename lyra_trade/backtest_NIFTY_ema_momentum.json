@@ -1,0 +1,19 @@
+{
+  "symbol": "NIFTY",
+  "strategy": "ema_momentum",
+  "metrics": {
+    "total_return": -0.035,
+    "annualized_return": -0.0013,
+    "num_trades": 1,
+    "win_rate": 0.0,
+    "avg_win": 0,
+    "avg_loss": -3490.5,
+    "profit_factor": 0.0,
+    "sharpe_ratio": -0.19,
+    "max_drawdown": 0.035,
+    "expectancy": -3490.5,
+    "total_pnl": -3497.87,
+    "final_equity": 96502.13
+  },
+  "num_trades": 1
+}
