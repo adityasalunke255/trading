@@ -1,0 +1,19 @@
+{
+  "symbol": "NIFTY",
+  "strategy": "vwap_mean_revert",
+  "metrics": {
+    "total_return": -0.9677,
+    "annualized_return": -0.0392,
+    "num_trades": 535,
+    "win_rate": 0.4355,
+    "avg_win": 84.2,
+    "avg_loss": -373.58,
+    "profit_factor": 0.17,
+    "sharpe_ratio": -1.33,
+    "max_drawdown": 0.9702,
+    "expectancy": -174.21,
+    "total_pnl": -96766.44,
+    "final_equity": 3233.56
+  },
+  "num_trades": 535
+}
