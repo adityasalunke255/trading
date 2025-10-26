@@ -1,5 +1,5 @@
 # Core Dependencies
-streamlit>=1.32.0
+streamlit>=1.30.0
 pandas>=2.0.0
 numpy>=1.24.0
 python-dotenv>=1.0.0
@@ -14,7 +14,6 @@ yfinance>=0.2.30
 requests>=2.31.0
 
 # Technical Analysis
-pandas-ta>=0.3.14b
 scipy>=1.11.0
 
 # Charting
