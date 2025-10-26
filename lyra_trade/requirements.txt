@@ -1,38 +1,31 @@
 # Core Dependencies
 streamlit>=1.32.0
-pandas>=2.2.0
-numpy>=1.26.0
+pandas>=2.0.0
+numpy>=1.24.0
 python-dotenv>=1.0.0
-pyyaml>=6.0.1
+pyyaml>=6.0.0
 
 # Database
-duckdb>=0.10.0
+duckdb>=0.9.0
 
 # Data Sources
-nsepy>=0.8
-yfinance>=0.2.36
+nsepy
+yfinance>=0.2.30
 requests>=2.31.0
 
-# Technical Analysis & Backtesting
-vectorbt>=0.26.0
-ta-lib>=0.4.28
-scipy>=1.12.0
+# Technical Analysis
+pandas-ta>=0.3.14b
+scipy>=1.11.0
 
 # Charting
-mplfinance>=0.12.10
-plotly>=5.19.0
-kaleido>=0.2.1
+mplfinance==0.12.10b0
+plotly>=5.18.0
 
 # LLM Integration
 emergentintegrations
 
 # Utilities
-structlog>=24.1.0
-tenacity>=8.2.3
-pytz>=2024.1
+structlog>=23.0.0
+tenacity>=8.2.0
+pytz>=2023.3
 python-dateutil>=2.8.2
-
-# Optional ML (for future phases)
-# scikit-learn>=1.4.0
-# xgboost>=2.0.3
-# shap>=0.44.0
